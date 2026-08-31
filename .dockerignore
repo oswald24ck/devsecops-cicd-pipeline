@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.log
+.env
+terraform
+screenshots
+README.md
+.gitignore
